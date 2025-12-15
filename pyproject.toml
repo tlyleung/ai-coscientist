@@ -1,0 +1,23 @@
+[project]
+name = "ai-coscientist"
+version = "0.1.0"
+description = "Implementation of Google DeepMind's AI Co-Scientist"
+readme = "README.md"
+authors = [
+    { name = "Timothy Leung", email = "timothyleung@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+ai-coscientist = "ai_coscientist:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "dotenv>=0.9.9",
+    "ruff>=0.14.9",
+]
